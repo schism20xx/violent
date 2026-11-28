@@ -1,0 +1,14 @@
+{
+  "name": "violet-forum",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Фиолетовый форум: старый стиль, без cookies, SQLite или PostgreSQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test.js"
+  },
+  "engines": { "node": ">=22.5.0" },
+  "dependencies": { "pg": "^8.13.1" }
+}
